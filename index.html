@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body style="background-color: gray; border: 3cm; border-color: black;">
+    <h2>Helping Tinu to test error codes!</h2>
+    <h3 style="color: maroon; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">Hello Tinu! Hope your well, today im going to help you see how to produce and display errors and error codes!</h3>
+    <h3 style="color: darkolivegreen; font-family: 'Times New Roman', Times, serif;">As you can see below, we have various paragraphs with different ids, then in the script we have two variables, x and y, these variables are then normally added as seen below.</h3>
+    <h3 style="color: aquamarine; font-family: Arial, Helvetica, sans-serif;">We also use an arrow function to add and display these two variables below. We put all this code in the try loop so we can trigger an error by adding the wrong id when adding x and y to display an error. We then display that error by catching it. Happy coding!</h3>
+    <p id="number_result"></p>
+    <p id="string_result"></p>
+    <p id="arrow_result"></p>
+    <p id="error_message" style="color:red;"></p>
+
+    <script>
+        var x = 70;
+        var y = 90;
+        add = (a, b) => a + b;
+
+        try {
+            document.getElementById("number_result").innerHTML = x + y;
+            document.getElementById("string_result").innerHTML = String(x) + String(y);
+
+            document.getElementById("arrow_result").innerHTML = add(4, 6);
+
+            document.getElementById("wrong_id").innerHTML = x + y;
+
+        }
+        catch (err) {
+            document.getElementById("error_message").innerHTML = "Error Message: " + err.message;
+        }
+    </script>
+</body>
+</html>
